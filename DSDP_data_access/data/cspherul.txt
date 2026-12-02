@@ -1,0 +1,14 @@
+leg	site	hole	core	section	top interval depth(cm)	bottom interval depth (cm)	coredepth(m)	sample depth(m)	total number of observed fossils	investigators name	publication date (month/year)	dsdp initial report volume number	fossil group	group abundance	chemical overgrowth	chemical dissolution	mechanical preservations	age	page number reference	fossil code	fossil	fossil abundance	fossil preservation	record join code
+35	323		15	5	127.0	129.0	655.00	662.53	 1	ROGL	08/1976	35	CALCISPHERULIDES					NO AGE GIVEN	704	KPITH0030	Pithonella bolli	PRESENT	  	1
+35	323		15	6	51.0	53.0	655.00	663.27	 2	ROGL	08/1976	35	CALCISPHERULIDES					NO AGE GIVEN	704	KPITH0020	Pithonella antarctica	PRESENT	  	1
+35	323		15	6	51.0	53.0	655.00	663.27	 2	ROGL	08/1976	35	CALCISPHERULIDES					NO AGE GIVEN	704	KPITH0230	Pithonella titanoplax	PRESENT	  	1
+35	323		15	CC	0.0	0.0	655.00	664.35	 2	ROGL	08/1976	35	CALCISPHERULIDES					NO AGE GIVEN	704	KPITH0010	Pithonella sp.	PRESENT	  	1
+35	323		15	CC	0.0	0.0	655.00	664.35	 2	ROGL	08/1976	35	CALCISPHERULIDES					NO AGE GIVEN	704	KPITH0230	Pithonella titanoplax	PRESENT	  	1
+35	323		16	2	77.0	79.0	664.50	666.78	 3	ROGL	08/1976	35	CALCISPHERULIDES					NO AGE GIVEN	709	KPITH0020	Pithonella antarctica	PRESENT	  	1
+35	323		16	2	77.0	79.0	664.50	666.78	 3	ROGL	08/1976	35	CALCISPHERULIDES					NO AGE GIVEN	709	KPITH0030	Pithonella bolli	PRESENT	  	1
+35	323		16	2	77.0	79.0	664.50	666.78	 3	ROGL	08/1976	35	CALCISPHERULIDES					NO AGE GIVEN	709	KPITH0080	Pithonella fusiformis	PRESENT	  	1
+40	363		18	1	52.0	54.0	325.50	326.03	 1	BOLLI,H.M.	07/1978	40	CALCISPHERULIDES						824	KPITH0230	Pithonella titanoplax	PRESENT	  	1
+40	363		18	1	70.0	72.0	325.50	326.21	 1	BOLLI,H.M.	07/1978	40	CALCISPHERULIDES						824	KPITH0031	Pithonella bolli (q)	PRESENT	  	1
+44	391	C	50	1	47.0	62.0	1371.00	54.50	 2	BOLLI,H.M.		44	CALCISPHERULIDES						914	KBONE0010	Bonetocardiella paulaworstellae	PRESENT	  	1
+44	391	C	50	1	47.0	62.0	1371.00	54.50	 2	BOLLI,H.M.		44	CALCISPHERULIDES						914	KBONE0020	Bonetocardiella williambensonii	PRESENT	  	1
+44	391	C	52	2	56.0	62.0	1390.00	59.00	 1	BOLLI,H.M.		44	CALCISPHERULIDES						916	KBONE0020	Bonetocardiella williambensonii	PRESENT	  	1

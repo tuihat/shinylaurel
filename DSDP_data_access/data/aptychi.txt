@@ -1,0 +1,41 @@
+leg	site	hole	core	section	top interval depth(cm)	bottom interval depth (cm)	coredepth(m)	sample depth(m)	total number of observed fossils	investigators name	publication date (month/year)	dsdp initial report volume number	fossil group	group abundance	chemical overgrowth	chemical dissolution	mechanical preservations	age	page number reference	fossil code	fossil	fossil abundance	fossil preservation	record join code
+11	105		18	4	74.0	75.0	421.00	74.50	 1	RENZ,O.		11	APTYCHI						610	ALAME0110	Lamellaptychus seranonis	PRESENT	  	1
+11	105		18	4	95.0	97.0	421.00	96.00	 1	RENZ,O.		11	APTYCHI						610	ALAME0020	Lamellaptychus angulocostatus	PRESENT	  	1
+11	105		18	4	126.0	127.0	421.00	126.50	 1	RENZ,O.		11	APTYCHI						610	ALAME0030	Lamellaptychus angulocostatus atlanticus	PRESENT	  	1
+11	105		18	4	140.0	142.0	421.00	141.00	 1	RENZ,O.		11	APTYCHI						610	ALAME0040	Lamellaptychus angulocostatus atlanticusradiatus	PRESENT	  	1
+11	105		18	5	28.0	29.0	421.00	28.50	 2	RENZ,O.		11	APTYCHI						610	ALAME0030	Lamellaptychus angulocostatus atlanticus	PRESENT	  	1
+11	105		18	5	28.0	29.0	421.00	28.50	 2	RENZ,O.		11	APTYCHI						610	ALAME0021	Lamellaptychus angulocostatus (q)	PRESENT	  	1
+11	105		18	5	38.0	39.0	421.00	38.50	 1	RENZ,O.		11	APTYCHI						610	ALAME0110	Lamellaptychus seranonis	PRESENT	  	1
+11	105		18	5	108.0	110.0	421.00	109.00	 1	RENZ,O.		11	APTYCHI						610	ALAME0060	Lamellaptychus joides	PRESENT	  	1
+11	105		18	5	131.0	132.0	421.00	131.50	 1	RENZ,O.		11	APTYCHI						610	ALAME0030	Lamellaptychus angulocostatus atlanticus	PRESENT	  	1
+11	105		33	2	86.0	88.0	558.00	87.00	 1	RENZ,O.		11	APTYCHI						610	ALAME0071	Lamellaptychus lamellosus (q)	PRESENT	  	1
+11	105		33	2	89.0	91.0	558.00	90.00	 1	RENZ,O.		11	APTYCHI						610	APUNC0020	Punctaptychus punctatus	PRESENT	  	1
+11	105		33	3	44.0	45.0	558.00	44.50	 1	RENZ,O.		11	APTYCHI						610	ALAME0100	Lamellaptychus rectecostatus crassocostatus	PRESENT	  	1
+11	105		34	3	114.0	115.0	567.00	114.50	 1	RENZ,O.		11	APTYCHI						610	ALAME0050	Lamellaptychus beyrichi	PRESENT	  	1
+11	105		35	4	13.0	15.0	576.00	14.00	 1	RENZ,O.		11	APTYCHI						610	ALAME0010	Lamellaptychus sp.	PRESENT	  	1
+11	105		36	1	0.0	0.0	585.00	0.00	 1	RENZ,O.		11	APTYCHI						610	APUNC0010	Punctaptychus monsalvensis	PRESENT	  	1
+11	105		36	1	127.0	130.0	585.00	128.50	 1	RENZ,O.		11	APTYCHI						610	AASPI0010	Aspidoceras pawlowi	PRESENT	  	1
+11	105		36	2	34.0	36.0	585.00	35.00	 1	RENZ,O.		11	APTYCHI						610	ALAME0080	Lamellaptychus murocostatus	PRESENT	  	1
+11	105		36	2	105.0	107.0	585.00	106.00	 1	RENZ,O.		11	APTYCHI						610	ALAEI0010	Laevilamellaptychus	PRESENT	  	1
+11	105		37	5	32.0	35.0	594.00	33.50	 1	RENZ,O.		11	APTYCHI						610	ALAEV0010	Laevaptychus sp.	PRESENT	  	1
+11	105		37	6	105.0	106.0	594.00	105.50	 2	RENZ,O.		11	APTYCHI						610	ALAME0070	Lamellaptychus lamellosus	PRESENT	  	1
+11	105		37	6	105.0	106.0	594.00	105.50	 2	RENZ,O.		11	APTYCHI						610	APUNC0040	Punctaptychus sp.	PRESENT	  	1
+17	167		94	2	40.0	40.0	1166.00	40.00	 2	RENZ,O	08/1973	17	APTYCHI					NO AGE GIVEN	895	ALAME0091	Lamellaptychus rectocostatus (q)	PRESENT	  	1
+17	167		94	2	40.0	40.0	1166.00	40.00	 2	RENZ,O	08/1973	17	APTYCHI					NO AGE GIVEN	895	APUNC0030	Punctaptychus rectecostatus	PRESENT	  	1
+44	391	C	14	2	12.0	13.0	1000.50	12.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0020	Lamellaptychus angulocostatus	PRESENT	  	1
+44	391	C	17	1	77.0	78.0	1029.00	77.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0035	Lamellaptychus angulocostatus planus	PRESENT	  	1
+44	391	C	24	2	104.0	105.0	1124.00	104.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0110	Lamellaptychus seranonis	PRESENT	  	1
+44	391	C	24	5	78.0	79.0	1124.00	78.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0111	Lamellaptychus seraninis fractocostatus	PRESENT	  	1
+44	391	C	25	1	85.0	86.0	1133.50	85.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0110	Lamellaptychus seranonis	PRESENT	  	1
+44	391	C	25	2	74.0	75.0	1133.50	74.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0114	Lamellaptychus subseranonis	PRESENT	  	1
+44	391	C	27	4	109.0	110.0	1152.50	109.50	 2	RENZ,O.		44	APTYCHI						908	ALAME0065	Lamellaptychus aerthae (q)	PRESENT	  	1
+44	391	C	27	4	109.0	110.0	1152.50	109.50	 2	RENZ,O.		44	APTYCHI						908	ALAME0057	Lamellaptychus excavatus	PRESENT	  	1
+44	391	C	28	3	31.0	32.0	1162.00	31.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0112	Lamellaptychus stellariformis	PRESENT	  	1
+44	391	C	31	2	2.0	3.0	1190.50	2.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0085	Lamellaptychus postbermudensis	PRESENT	  	1
+44	391	C	31	4	32.0	33.0	1190.50	32.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0012	Lamellaptychus aplanatus	PRESENT	  	1
+44	391	C	31	5	145.0	146.0	1190.50	145.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0072	Lamellaptychus loridi	PRESENT	  	1
+44	391	C	32	4	50.0	51.0	1200.00	50.50	 2	RENZ,O.		44	APTYCHI						908	ALAME0015	Lamellaptychus altus	PRESENT	  	1
+44	391	C	32	4	50.0	51.0	1200.00	50.50	 2	RENZ,O.		44	APTYCHI						908	ALAME0055	Lamellaptychus challengeri	PRESENT	  	1
+44	391	C	33	3	13.0	14.0	1209.50	13.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0075	Lamellaptychus mortilleti	PRESENT	  	1
+44	391	C	34	2	62.0	63.0	1219.00	62.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0045	Lamellaptychus bahamensis	PRESENT	  	1
+44	391	C	36	1	104.0	105.0	1238.00	104.50	 1	RENZ,O.		44	APTYCHI						908	ALAME0120	Lamellaptychus transitorius	PRESENT	  	1
