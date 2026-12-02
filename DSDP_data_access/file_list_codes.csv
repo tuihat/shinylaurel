@@ -1,0 +1,23 @@
+data_type,file_name,data_category,unique_ID
+age assignments,agecode.txt,age model,codes_1
+algae,algae.txt,biostratigraphy,codes_2
+ammonite,ammonite.txt,biostratigraphy,codes_3
+aptychi,aptychi.txt,biostratigraphy,codes_4
+archaeomonads,archaeom.txt,biostratigraphy,codes_5
+benthic foraminifera,b_forams.txt,biostratigraphy,codes_6
+bryozoans,bryozoan.txt,biostratigraphy,codes_7
+calcispherulides,cspherul.txt,biostratigraphy,codes_9
+crinoids,crinoids.txt,biostratigraphy,codes_8
+diatoms,diatoms.txt,biostratigraphy,codes_10
+dinoflagellates,dinoflag.txt,biostratigraphy,codes_11
+ebridians and actiniscaceae,ebri_act.txt,biostratigraphy,codes_12
+fish debris,fish_deb.txt,biostratigraphy,codes_13
+nannofossils,nannos.txt,biostratigraphy,codes_14
+ostracods,ostracod.txt,biostratigraphy,codes_15
+phytolitharia,phyliths.txt,biostratigraphy,codes_17
+planktonic foraminifera,p_forams.txt,biostratigraphy,codes_16
+pollen,pollen.txt,biostratigraphy,codes_18
+radiolarians,radiolar.txt,biostratigraphy,codes_19
+rhyncollites,rhyncoll.txt,biostratigraphy,codes_20
+silicoflagellates,siliflag.txt,biostratigraphy,codes_21
+trace fossils,trfossil.txt,biostratigraphy,codes_22

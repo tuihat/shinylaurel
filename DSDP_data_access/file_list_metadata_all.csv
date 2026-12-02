@@ -1,0 +1,51 @@
+data_type,file_name,data_category,unique_ID,meta_type
+age assignments,agecode.txt,age model,codes_1,code_files
+algae,algae.txt,biostratigraphy,codes_2,code_files
+ammonite,ammonite.txt,biostratigraphy,codes_3,code_files
+aptychi,aptychi.txt,biostratigraphy,codes_4,code_files
+archaeomonads,archaeom.txt,biostratigraphy,codes_5,code_files
+benthic foraminifera,b_forams.txt,biostratigraphy,codes_6,code_files
+bryozoans,bryozoan.txt,biostratigraphy,codes_7,code_files
+crinoids,crinoids.txt,biostratigraphy,codes_8,code_files
+calcispherulides,cspherul.txt,biostratigraphy,codes_9,code_files
+diatoms,diatoms.txt,biostratigraphy,codes_10,code_files
+dinoflagellates,dinoflag.txt,biostratigraphy,codes_11,code_files
+ebridians and actiniscaceae,ebri_act.txt,biostratigraphy,codes_12,code_files
+fish debris,fish_deb.txt,biostratigraphy,codes_13,code_files
+nannofossils,nannos.txt,biostratigraphy,codes_14,code_files
+ostracods,ostracod.txt,biostratigraphy,codes_15,code_files
+planktonic foraminifera,p_forams.txt,biostratigraphy,codes_16,code_files
+phytolitharia,phyliths.txt,biostratigraphy,codes_17,code_files
+pollen,pollen.txt,biostratigraphy,codes_18,code_files
+radiolarians,radiolar.txt,biostratigraphy,codes_19,code_files
+rhyncollites,rhyncoll.txt,biostratigraphy,codes_20,code_files
+silicoflagellates,siliflag.txt,biostratigraphy,codes_21,code_files
+trace fossils,trfossil.txt,biostratigraphy,codes_22,code_files
+alternating field demagnetization,afd_mag.txt,paleomagnetism,doc_1,documentation
+age codes,agecode.txt,age model,doc_2,documentation
+age profiles,ageprof.txt,age model,doc_3,documentation
+carbonate and carbon,carbon.txt,geochemistry,doc_4,documentation
+depth and recovery,coredep.txt,operations,doc_5,documentation
+density and porosity,density.txt,physical properties,doc_6,documentation
+spinner magnetometer,dsed_mag.txt,paleomagnetism,doc_7,documentation
+explanatory notes,explan.txt,summary,doc_8,documentation
+grain size distribution,grain.txt,physical properties,doc_9,documentation
+gamma ray attenuation,grape.txt,physical properties,doc_10,documentation
+core description - hard rock,hr_desc.txt,core description,doc_11,documentation
+rock magnetic measurements,hr_mag.txt,paleomagnetism,doc_12,documentation
+major element analyses - hard rock,hr_major.txt,geochemistry,doc_13,documentation
+minor and trace element analyses - hard rock,hr_minor.txt,geochemistry,doc_14,documentation
+core description - thin sections,hr_thin.txt,core description,doc_15,documentation
+paleontology data base,paleo.txt,biostratigraphy,doc_16,documentation
+sediment strength (penetrometer),penetrom.txt,physical properties,doc_17,documentation
+"core description - screen, sediments",screen.txt,core description,doc_18,documentation
+sediment chemistry,sedchem.txt,geochemistry,doc_19,documentation
+site summary,sitesum.txt,operations,doc_20,documentation
+smear slides,smear.txt,core description,doc_21,documentation
+sonic velocity,sonic.txt,physical properties,doc_22,documentation
+spinner magnetometer (long-core),spin_mag.txt,paleomagnetism,doc_23,documentation
+vane shear,vane.txt,physical properties,doc_24,documentation
+"core description - visual, sediments",vistxt.txt,core description,doc_25,documentation
+interstitial water,water.txt,geochemistry,doc_26,documentation
+x-ray diffraction - UCR,xraymin.txt,geochemistry,doc_27,documentation
+x-ray diffraction - other labs,xrdwhoi.txt,geochemistry,doc_28,documentation

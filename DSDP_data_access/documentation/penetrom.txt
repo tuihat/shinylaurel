@@ -1,0 +1,54 @@
+
+              ==============================
+              = Deep Sea Drilling Project  =
+              =   Penetrometer Data Set    =
+              ==============================
+
+  I.  INTRODUCTION
+
+  The Penetrometer test was performed onboard Glomar Challenger in the
+  earlier Legs of the DSDP.  The test is generally considered to be only
+  a qualitative indicator of sediment strength.  The test was subsequently
+  discontinued and to our knowledge no in depth studies of these results
+  was ever undertaken.  Digitized data is available only for Legs 4, 6-15.
+  Data was probably taken on other Legs, but not digitized.  Depths
+  reported in this file were computed at the time of the cruise and will
+  reflect any corrections to corrections to core depths.
+
+  Reference:
+  Bennett, R. H., Nastav, F. L., Bryant, W. R., Strength Measurements.
+  1984. In Heath, G. R., Ed., Sedimentology, Physical Properties, and
+  Geochemistry in the Initial Reports of the Deep Sea Drilling Project
+  Volumes 1-44: An Overview., National Geophysical Data Center, Boulder,
+  Colorado, USA, 80303.
+
+  II.  Record Format
+
+  Record length = 80 characters.
+
+  COLUMN   FIELD                             FORMAT
+  ======   ===============================   ======
+   1- 2    Leg                               A2
+   3- 5    Site                              A3
+   6       Hole                              A1
+   7- 9    Core                              A3
+  10-11    Section                           A2
+  12-18    Top of Core Depth (m)             F7.1
+  19-27    Depth of Penetration #1 (m)       F9.3
+  28-36    Penetration #1 (cm)               F9.1
+  37-45    Depth of Penetration #2 (m)       F9.3
+  46-54    Penetration #2 (cm)               F9.1
+  55-63    Depth of Penetration #3 (m)       F9.3
+  64-72    Penetration #3 (cm)               F9.1
+
+
+  NGDC Note:  These data do not fit the above format.  We were
+  advised by the DSDP data management staff that the data are
+  completly unstandardized.  Penetrometer data were included only for
+  the sake of completeness.
+
+Data were heavily edited to make the Leg, Hole, Core fields match the
+"Standard DSDP identifier" format used in all of the other data files,
+ie. leading zeros were removed and numbers aligned within the proper
+columns.  No other editing was done.
+

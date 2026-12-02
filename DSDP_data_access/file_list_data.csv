@@ -1,0 +1,49 @@
+data_type,file_name,data_category,unique_ID
+age assignments,ageprof.txt,age model,data_2
+algae,algae.txt,biostratigraphy,data_3
+alternating field demagnetization,afd_mag.txt,paleomagnetism,data_1
+ammonite,ammonite.txt,biostratigraphy,data_4
+aptychi,aptychi.txt,biostratigraphy,data_5
+archaeomonads,archaeom.txt,biostratigraphy,data_6
+benthic foraminifera,b_forams.txt,biostratigraphy,data_7
+bryozoans,bryozoan.txt,biostratigraphy,data_8
+calcispherulides,cspherul.txt,biostratigraphy,data_12
+carbonate and carbon,carbon.txt,geochemistry,data_9
+core description - hard rock,hr_desc.txt,core description,data_21
+"core description - screen, sediments",screen.txt,core description,data_33
+"core description - visual, sediments",vistxt.txt,core description,data_41
+crinoids,crinoids.txt,biostratigraphy,data_11
+density and porosity,density.txt,physical properties,data_13
+depth and recovery,coredep.txt,operations,data_10
+diatoms,diatoms.txt,biostratigraphy,data_14
+dinoflagellates,dinoflag.txt,biostratigraphy,data_15
+ebridians and actiniscaceae,ebri_act.txt,biostratigraphy,data_17
+fish debris,fish_deb.txt,biostratigraphy,data_18
+gamma ray attenuation,grape.txt,physical properties,data_20
+grain size distribution,grain.txt,physical properties,data_19
+interstitial water,water.txt,geochemistry,data_42
+major element analyses - hard rock,hr_major.txt,geochemistry,data_24
+minor and trace element analyses - hard rock,hr_minor.txt,geochemistry,data_25
+nannofossils,nannos.txt,biostratigraphy,data_26
+ostracods,ostracod.txt,biostratigraphy,data_27
+phytolitharia,phyliths.txt,biostratigraphy,data_29
+planktonic foraminifera,p_forams.txt,biostratigraphy,data_28
+pollen,pollen.txt,biostratigraphy,data_30
+radiolarians,radiolar.txt,biostratigraphy,data_31
+rhyncollites,rhyncoll.txt,biostratigraphy,data_32
+rock magnetic measurements,hr_mag.txt,paleomagnetism,data_22
+rock magnetic measurements - curie,hr_mag_curie.txt,paleomagnetism,data_23
+silicoflagellates,siliflag.txt,biostratigraphy,data_34
+site summary,sitesum.txt,operations,data_35
+smear slides,smear.txt,core description,data_36
+sonic velocity,sonic.txt,physical properties,data_37
+spinner magnetometer,dsed_mag.txt,paleomagnetism,data_16
+spinner magnetometer (long-core),spin_mag.txt,paleomagnetism,data_38
+trace fossils,trfossil.txt,biostratigraphy,data_39
+vane shear,vane.txt,physical properties,data_40
+"x-ray diffraction - other labs, bulk",xrw_bulk.txt,geochemistry,data_46
+"x-ray diffraction - other labs, clay",xrw_clay.txt,geochemistry,data_47
+"x-ray diffraction - other labs, silt",xrw_silt.txt,geochemistry,data_48
+"x-ray diffraction - UCR, bulk",xrd_bulk.txt,geochemistry,data_43
+"x-ray diffraction - UCR, clay",xrd_clay.txt,geochemistry,data_44
+"x-ray diffraction - UCR, silt",xrd_silt.txt,geochemistry,data_45

@@ -1,0 +1,204 @@
+                                                                             
+NOAGE 00000000   NO AGE GIVEN                                                
+UNK   00000000   UNKNOWN-DUMMY CODE                                          
+CENO  10000000 1 CENOZOIC                                          0.0   65.0
+QUAT  10100000 2 QUATERNARY                                        0.0    1.8
+UQUAT 10110000 3 UPPER QUATERNARY                                  0.0    0.8
+HOLO  10111000 4 HOLOCENE                                          0.0  0.011
+RECENT10111000 4 RECENT                                            0.0  0.011
+GLAC  10111010 4 GLACIAL                                           0.0    0.8
+MQUAT 10130000 3 #PROV. MQUAT                                      0.0    1.8
+PLEIST10133000 4 PLEISTOCENE                                     0.011    1.8
+UPLEIS10133100 5 UPPER PLEISTOCENE                                0.01    0.7
+MPLEIS10133300 5 MIDDLE PLEISTOCENE                                0.8    1.2
+LPLEIS10133500 5 LOWER PLEISTOCENE                                 1.2    1.8
+LQUAT 10150000 3 LOWER QUATERNARY                                  0.8    1.8
+TERT  10300000 2 TERTIARY                                          1.8   65.0
+NEOG  10310000 3 NEOGENE                                           1.8   22.5
+UTERT 10310000 3 UPPER TERTIARY                                    1.8   22.5
+PLIO  10311000 4 PLIOCENE                                          1.8    5.0
+UPLIO 10311100 5 UPPER PLIOCENE                                    1.8    3.4
+MPLIO 10311300 5 MIDDLE PLIOCENE                                   3.0    4.0
+LPLIO 10311500 5 LOWER PLIOCENE                                    3.4    5.0
+MIO   10313000 4 MIOCENE                                           5.0   22.5
+UMIO  10313100 5 UPPER MIOCENE                                     5.0   10.5
+MMIO  10313300 5 MIDDLE MIOCENE                                   10.5   16.0
+LMIO  10313500 5 LOWER MIOCENE                                    16.0   22.5
+MTERT 10320000 3 MIDDLE TERTIARY                                  16.0   30.0
+LTERT 10330000 3 LOWER TERTIARY                                   22.5   65.0
+PALG  10330000 3 PALEOGENE                                        22.5   65.0
+OLIG  10331000 5 OLIGOCENE                                        22.5   37.5
+UOLIG 10331100 5 UPPER OLIGOCENE                                  22.5   30.0
+MOLIG 10331300 5 MIDDLE OLIGOCENE                                 29.0   32.0
+LOLIG 10331500 5 LOWER OLIGOCENE                                  30.0   37.5
+EOC   10333000 4 EOCENE                                           37.5   53.5
+UEOC  10333100 5 UPPER EOCENE                                     37.5   43.0
+MEOC  10333300 5 MIDDLE EOCENE                                    43.0   49.0
+LEOC  10333500 5 LOWER EOCENE                                     49.0   53.5
+PAL   10335000 4 PALEOCENE                                        53.5   65.0
+UPAL  10335100 5 UPPER PALEOCENE                                  53.5   60.0
+MPAL  10335300 5 MIDDLE PALEOCENE                                 58.0   60.0
+LPAL  10335500 5 LOWER PALEOCENE                                  60.0   65.0
+DANIAN10337000 4 DANIAN                                           60.0   65.0
+UDAN  10337100 5 UPPER DANIAN                                     60.0   61.3
+MDAN  10337300 5 MIDDLE DANIAN                                    61.3   63.4
+LDAN  10337500 5 LOWER DANIAN                                     63.4   65.0
+MESO  30000000 1 MESOZOIC                                         65.0  225.0
+CRET  30100000 2 CRETACEOUS                                       65.0  135.0
+UCRET 30110000 3 UPPER CRETACEOUS                                 65.0  100.0
+SENON 30111000 4 SENONIAN                                         65.0   86.0
+USENON30111100 5 UPPER SENONIAN                                   65.0   78.0
+MAEST 30111110 6 MAESTRICHTIAN                                    65.0   70.0
+UMAEST30111111 7 UPPER MAESTRICHTIAN                              65.0   67.5
+MMAEST30111113 7 MIDDLE MAESTRICHTIAN                             66.0   67.0
+LMAEST30111115 7 LOWER MAESTRICHTIAN                              67.5   70.0
+CAMP  30111130 6 CAMPANIAN                                        70.0   78.0
+UCAMP 30111131 7 UPPER CAMPANIAN                                  70.0   74.0
+MCAMP 30111133 7 MIDDLE CAMPANIAN                                 72.0   76.0
+LCAMP 30111135 7 LOWER CAMPANIAN                                  74.0   78.0
+LSENON30111300 5 LOWER SENONIAN                                   78.0   86.0
+SANTO 30111310 6 SANTONIAN                                        78.0   82.0
+USANTO30111311 7 UPPER SANTONIAN                                  78.0   80.0
+MSANTO30111313 7 MIDDLE SANTONIAN                                 79.0   81.0
+LSANTO30111315 7 LOWER SANTONIAN                                  80.0   82.0
+CONIA 30111330 6 CONIACIAN                                        82.0   86.0
+UCONIA30111331 7 UPPER CONIACIAN                                  82.0   84.0
+MCONIA30111333 7 MIDDLE CONIACIAN                                 83.0   85.0
+LCONIA30111335 7 LOWER CONIACIAN                                  84.0   86.0
+UCRET*30113100 3 UPPER CRETACEOUS                                 65.0  100.0
+TURON 30113110 6 TURONIAN                                         86.0   92.0
+UTURON30113111 7 UPPER TURONIAN                                   86.0   88.0
+MTURON30113113 7 MIDDLE TURONIAN                                  88.0   90.0
+LTURON30113115 7 LOWER TURONIAN                                   90.0   92.0
+CENOM 30113130 6 CENOMANIAN                                       92.0  100.0
+UCENOM30113131 7 UPPER CENOMANIAN                                 92.0   95.0
+MCENOM30113133 7 MIDDLE CENOMANIAN                                95.0   97.5
+LCENOM30113135 7 LOWER CENOMANIAN                                 97.5  100.0
+LCRET 30130000 3 LOWER CRETACEOUS                                100.0  135.0
+LCRET*30131100 3 LOWER CRETACEOUS                                100.0  135.0
+ALB   30131110 6 ALBIAN                                          100.0  108.0
+UALB  30131111 7 UPPER ALBIAN                                    100.0  104.0
+MALB  30131113 7 MIDDLE ALBIAN                                   104.0  106.0
+LALB  30131115 7 LOWER ALBIAN                                    106.0  108.0
+APT   30131130 6 APTIAN                                          108.0  110.0
+UAPT  30131131 7 UPPER APTIAN                                    108.0  112.0
+MAPT  30131133 7 MIDDLE APTIAN                                   101.5  111.5
+LAPT  30131135 7 LOWER APTIAN                                    112.0  115.0
+BARRE 30131150 6 BARREMIAN                                       115.0  121.0
+UBARRE30131151 7 UPPER BARREMIAN                                 115.0  118.0
+MBARRE30131153 7 MIDDLE BARREMIAN                                118.0  119.5
+LBARRE30131155 7 LOWER BARREMIAN                                 118.0  121.0
+NEOC  30133000 4 NEOCOMIAN                                       121.0  135.0
+NEOC* 30133100 4 NEOCOMIAN                                       121.0  135.0
+HAUT  30133110 6 HAUTERIVIAN                                     121.0  126.0
+UHAUT 30133111 7 UPPER HAUTERIVIAN                               121.0  123.0
+MHAUT 30133113 7 MIDDLE HAUTERIVIAN                              123.0  124.0
+LHAUT 30133115 7 LOWER HAUTERIVIAN                               123.0  126.0
+VALAN 30133130 6 VALANGINIAN                                     126.0  131.0
+UVALAN30133131 7 UPPER VALANGINIAN                               126.0  128.5
+MVALAN30133133 7 MIDDLE VALANGINIAN                              127.5  129.0
+LVALAN30133135 7 LOWER VALANGINIAN                               128.5  131.0
+BERRI 30133150 6 BERRIASIAN                                      131.0  135.0
+UBERRI30133151 7 UPPER BERRIASIAN                                131.0  133.0
+MBERRI30133153 7 MIDDLE BERRIASIAN                               132.0  134.0
+LBERRI30133155 7 LOWER BERRIASIAN                                133.0  135.0
+JUR   30300000 2 JURASSIC                                        135.0  192.0
+UJUR  30310000 3 UPPER JURASSIC                                  135.0  149.0
+UJUR* 30311100 3 UPPER JURASSIC                                  135.0  149.0
+TITH  30311110 6 TITHONIAN                                       135.0  141.0
+UTITH 30311111 7 UPPER TITHONIAN                                 135.0  138.0
+MTITH 30311113 7 MIDDLE TITHONIAN                                137.0  140.0
+LTITH 30311115 7 LOWER TITHONIAN                                 138.0  141.0
+KIMMER30311130 6 KIMMERIDGIAN                                    138.0  143.0
+UKIMME30311131 7 UPPER KIMMERIDGIAN                              138.0  141.0
+MKIMME30311133 7 MIDDLE KIMMERIDGIAN                             140.0  142.0
+LKIMME30311135 7 LOWER KIMMERIDGIAN                              141.0  143.0
+OXFORD30311150 6 OXFORDIAN                                       143.0  149.0
+UOXFOR30311151 7 UPPER OXFORDIAN                                 143.0  145.0
+MOXFOR30311153 7 MIDDLE OXFORDIAN                                145.0  147.0
+LOXFOR30311155 7 LOWER OXFORDIAN                                 147.0  149.0
+MJUR  30330000 3 MIDDLE JURASSIC                                 149.0  171.0
+MJUR* 30331100 3 MIDDLE JURASSIC                                 149.0  171.0
+CALLO 30331110 6 CALLOVIAN                                       149.0  156.0
+UCALLO30331111 7 UPPER CALLOVIAN                                 149.0  151.0
+MCALLO30331113 7 MIDDLE CALLOVIAN                                151.0  154.0
+LCALLO30331115 7 LOWER CALLOVIAN                                 154.0  156.0
+BATH  30331130 6 BATHONIAN                                       156.0  165.0
+UBATH 30331131 7 UPPER BATHONIAN                                 156.0  160.0
+MBATH 30331133 7 MIDDLE BATHONIAN                                160.0  163.0
+LBATH 30331135 7 LOWER BATHONIAN                                 163.0  165.0
+BAJOC 30331150 6 BAJOCIAN                                        165.0  171.0
+UBAJOC30331151 7 UPPER BAJOCIAN                                  165.0  167.0
+MBAJOC30331153 7 MIDDLE BAJOCIAN                                 167.0  169.0
+LBAJOC30331155 7 LOWER BAJOCIAN                                  169.0  171.0
+LJUR  30350000 3 LOWER JURASSIC                                  171.0  192.0
+LJUR* 30351100 3 LOWER JURASSIC                                  171.0  192.0
+AALEN 30351110 6 AALENTIAN                                       192.0  193.0
+UAALEN30351111 7 UPPER AALENTIAN                                 171.0  172.0
+MAALEN30351113 7 MIDDLE AALENTIAN                                172.0  173.0
+LAALEN30351115 7 LOWER AALENTIAN                                 172.0  174.0
+TOAR  30351130 6 TOARCIAN                                        192.0  193.0
+UTOAR 30351131 7 UPPER TOARCIAN                                  174.0  176.0
+MTOAR 30351133 7 MIDDLE TOARCIAN                                 175.0  177.0
+LTOAR 30351135 7 LOWER TOARCIAN                                  176.0  178.0
+PLIENS30351150 6 PLIENSBACHIAN                                   192.0  193.0
+UPLIEN30351151 7 UPPER PLIENSBACHIAN                             178.0  180.0
+MPLIEN30351153 7 MIDDLE PLIENSBACHIAN                            180.0  181.0
+LPLIEN30351155 7 LOWER PLIENSBACHIAN                             181.0  183.0
+SINE  30351170 6 SINEMURIAN                                      192.0  193.0
+USINE 30351171 7 UPPER SINEMURIAN                                183.0  185.0
+MSINE 30351173 7 MIDDLE SINEMURIAN                               185.0  187.0
+LSINE 30351175 7 LOWER SINEMURIAN                                187.0  189.0
+HETTAN30351190 6 HETTANGIAN                                      192.0  193.0
+UHETTA30351191 7 UPPER HETTANGIAN                                189.0  190.0
+MHETTA30351193 7 MIDDLE HETTANGIAN                               190.0  191.0
+LHETTA30351195 7 LOWER HETTANGIAN                                190.0  192.0
+TRIA  30500000 2 TRIASSIC                                        192.0  193.0
+UTRIA 30510000 3 UPPER TRIASSIC                                  192.0  193.0
+RHAET 30511110 6 RHAETIAN                                        192.0  193.0
+URHAET30511111 7 UPPER RHAETIAN                                  192.0  193.0
+MRHAET30511113 7 MIDDLE RHAETIAN                                 192.0  193.0
+LRHAET30511115 7 LOWER RHAETIAN                                  192.0  193.0
+NORIAN30511130 6 NORIAN                                          192.0  193.0
+UNORIA30511131 7 UPPER NORIAN                                    192.0  193.0
+MNORIA30511133 7 MIDDLE NORIAN                                   192.0  193.0
+LNORIA30511135 7 LOWER NORIAN                                    192.0  193.0
+CARNIA30511150 6 CARNIAN                                         192.0  193.0
+UCARNI30511151 7 UPPER CARNIAN                                   192.0  193.0
+MCARNI30511153 7 MIDDLE CARNIAN                                  192.0  193.0
+LCARNI30511155 7 LOWER CARNIAN                                   192.0  193.0
+MTRI  30530000 3 MIDDLE TRIASSIC                                 192.0  193.0
+LADIN 30531110 6 LADINIAN                                        192.0  193.0
+ULADIN30531111 7 UPPER LADINIAN                                  192.0  193.0
+MLADIN30531113 7 MIDDLE LADINIAN                                 192.0  193.0
+LLADIN30531115 7 LOWER LADINIAN                                  192.0  193.0
+ANIS  30531130 6 ANISIAN                                         192.0  193.0
+UANIST30531131 7 UPPER ANISIAN                                   192.0  193.0
+MANIST30531133 7 MIDDLE ANISIAN                                  192.0  193.0
+LANIST30531135 7 LOWER ANISIAN                                   192.0  193.0
+LTRI  30550000 3 LOWER TRIASSIC                                  192.0  193.0
+SCYTHI30551110 6 SCYTHIAN                                        192.0  193.0
+USCYTH30551111 7 UPPER SCYTHIAN                                  192.0  193.0
+MSCYTH30551113 7 MIDDLE SCYTHIAN                                 192.0  193.0
+LSCYTH30551115 7 LOWER SCYTHIAN                                  192.0  193.0
+PALEOZ50000000 1 PALEOZOIC                                       192.0  193.0
+PERM  50100000 2 PERMIAN                                         192.0  193.0
+UPERM 50110000 3 UPPER PERMIAN                                   192.0  193.0
+MPERM 50130000 3 MIDDLE PERMIAN                                  192.0  193.0
+LPERM 50150000 3 LOWER PERMIAN                                   192.0  193.0
+CARB  50300000 2 CARBONIFEROUS                                   192.0  193.0
+UCARB 50310000 3 UPPER CARBONIFEROUS                             192.0  193.0
+LCARB 50330000 3 LOWER CARBONIFEROUS                             192.0  193.0
+DEVON 50500000 2 DEVONIAN                                        192.0  193.0
+UDEVON50510000 3 UPPER DEVONIAN                                  192.0  193.0
+MDEVON50530000 3 MIDDLE DEVONIAN                                 192.0  193.0
+LDEVON50550000 3 LOWER DEVONIAN                                  192.0  193.0
+SILUR 50700000 2 SILURIAN                                        192.0  193.0
+ORDO  50900000 2 ORDOVICIAN                                      192.0  193.0
+UORDO 50910000 3 UPPER ORDOVICIAN                                192.0  193.0
+LORDO 50930000 3 LOWER ORDOVICIAN                                192.0  193.0
+CAMB  51100000 2 CAMBRIAN                                        192.0  193.0
+UCAMB 51110000 3 UPPER CAMBRIAN                                  192.0  193.0
+MCAMB 51130000 3 MIDDLE CAMBRIAN                                 192.0  193.0
+LCAMB 51150000 3 LOWER CAMBRIAN                                  192.0  193.0
+PRECAM70000000 1 PRECAMBRIAN                                     192.0  193.0
