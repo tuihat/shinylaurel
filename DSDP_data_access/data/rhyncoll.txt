@@ -1,0 +1,3 @@
+leg	site	hole	core	section	top interval depth(cm)	bottom interval depth (cm)	coredepth(m)	sample depth(m)	total number of observed fossils	investigators name	publication date (month/year)	dsdp initial report volume number	fossil group	group abundance	chemical overgrowth	chemical dissolution	mechanical preservations	age	page number reference	fossil code	fossil	fossil abundance	fossil preservation	record join code
+41	367		35	CC	0.0	0.0	1119.50	0.00	 1	RENZ,O.		44	RHYNCOLLITES						908	VGONI0010	Goniatocheilus expansus	PRESENT	  	1
+44	391	C	44	6	29.0	30.0	1314.00	29.50	 1	RENZ,O.		44	RHYNCOLLITES						908	VPALE0010	Paleoteuthis honoratiamus (q)	PRESENT	  	1
