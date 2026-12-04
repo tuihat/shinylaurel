@@ -59,8 +59,7 @@ ui <- fluidPage(tags$head(tags$style(HTML("
                                    column-count: 10; 
                                    -moz-column-fill: auto;
                                    -column-fill: auto;
-                                 } 
-                                 google_analytics.html"))),
+                                 }"))),
                 titlePanel("DSDP, ODP, IODP Coring Type Stats"),
                 sidebarLayout(
                   sidebarPanel(

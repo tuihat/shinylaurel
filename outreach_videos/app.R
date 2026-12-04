@@ -1,6 +1,6 @@
 #Ocean Drilling Movie Database
 #started: 1 December 2021
-#updated: 13 May 2024
+#updated: 28 May 2026
 #Laurel Childress; childress@iodp.tamu.edu
 
 ###############################################################################
@@ -8,7 +8,7 @@
 #...Links to video content provided where available.
 ###############################################################################
 
-#Packages
+#######################--PACKAGES--#############################################
 if(!require(dplyr)){ #check if the package is installed and sourced
   install.packages("dplyr") #if not, install the package
   library(dplyr) #and source the package 
@@ -49,26 +49,27 @@ if(!require(shinydashboardPlus)){ #check if the package is installed and sourced
   library(shinydashboardPlus) #and source the package
 }
 ###############################################################################
+
+####################--IMPORT DATA--#############################################
 db <- read.csv("app_outreach_database.csv")
 
 exp_list <- unique(db$Exp.or.Group)
 exp_list <- sort(exp_list, decreasing = FALSE)
 keywords <- unique(db$Keywords)
 keywords <- sort(keywords, decreasing = FALSE)
+################################################################################
 
+####################--USER INTERFACE--##########################################
 ui <- dashboardPage(
-  title = "JR Outreach Videos", #website title
-  header = dashboardHeader(title = "JR Outreach Videos"),
+  title = "SOD - Outreach & Associated Videos", #website title
+  header = dashboardHeader(title = "SOD - Outreach & Associated Videos"),
   sidebar = dashboardSidebar(width = "0px"),
   body = dashboardBody(
     fluidRow(
     box(width = 3,
-        pickerInput('input1', 'Choose by expedition (or generic type):', choices = exp_list, options = list(`actions-box` = TRUE), multiple = T),
+        pickerInput('input1', 'Choose by expedition (or generic type):', choices = exp_list, options = list(`actions-box` = TRUE), multiple = T, selected = exp_list),
        hr(),
-       pickerInput('input2', 'Choose by keyword:', choices = keywords, options = list(`actions-box` = TRUE), multiple = T),
-       br(), br(),
-       h5("If you identify an error in this database or know of additional video footage please
-          contact the JRSO Media liason, http://iodp.tamu.edu/outreach/index.html")),
+       pickerInput('input2', 'Choose by keyword:', choices = keywords, options = list(`actions-box` = TRUE), multiple = T, selected = keywords)),
     box(width = 9,
         h5("Choose an expedition(s) and keyword(s) to search the database."),
         h5("To word search the entire database select all expeditions/generic types and all keywords. Then use the 'Search' function in
@@ -83,7 +84,9 @@ ui <- dashboardPage(
     br(),
     tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
     br(),
-    tags$i("This app can be cited by https://doi.org/10.5281/zenodo.10498831"),
+    tags$i("This app can be cited by",
+           a("https://doi.org/10.5281/zenodo.10498831", 
+             href = "https://doi.org/10.5281/zenodo.10498831")),
     tags$head(tags$style(HTML('
         /* logo */
         .skin-blue .main-header .logo {
@@ -104,13 +107,15 @@ ui <- dashboardPage(
                               background-color: #325669;
                               }
          .box-header{ display: none}'))),
-    tags$head(includeHTML(("google_analytics.html"))),
     tags$script("document.getElementsByClassName('sidebar-toggle')[0].style.visibility = 'hidden';")
   )
 )
+################################################################################
 
+#####################--SERVER FUNCTIONS-########################################
 server <- function(input, output, session) {
-  ########REACTIVE SEARCHED DATAFRAME#############################################
+  
+  #################--MANAGE USER INPUT--########################################
   chosen_Exp_keyword <- reactive({
     validate(
       need(input$input1 != "", "Please select expedition(s). If no specific expedition is desired, select all."),
@@ -140,7 +145,7 @@ server <- function(input, output, session) {
     df4 <- df4[with(df4, order(`Exp or Generic Type`, Title)),]
   })
   
-  ########RENDER SEARCH TABLE####################################################
+  #################--RENDER OUTPUT TABLE--######################################
   output$results_table <- DT::renderDataTable({
     DT::datatable(chosen_Exp_keyword(), options = list(pageLength = 10, scrollX = TRUE,
                                                        columnDefs = list(list(className = 'dt-center', targets="_all"))), 
@@ -174,6 +179,8 @@ server <- function(input, output, session) {
     names(df4)[9] <- "List of Keywords"
     df4 <- df4[with(df4, order(`Exp or Generic Type`, Title)),]
   })
+  
+  #################--DOWNLOAD HANDLERS--########################################
   # Downloadable csv of searched dataset ----
   output$download1 <- downloadHandler(
     filename = function() {

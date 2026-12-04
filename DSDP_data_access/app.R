@@ -40,7 +40,6 @@ if(!require(data.table)){ #check if the package is installed and sourced
   install.packages("data.table") #if not, install the package
   library(data.table) #and source the package 
 }
-
 ################################################################################
 
 ####################--IMPORT DATA--#############################################
@@ -101,7 +100,11 @@ ui <- fluidPage(useShinyjs(),
                                     tags$i("These are not official GCR applications 
                                     and functionality is not guaranteed. User assumes all risk."),
                                     br(),
-                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com")
+                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
+                                    br(),
+                                    tags$i("This app can be cited by",
+                                        a("https://doi.org/10.5281/zenodo.10498831", 
+                                        href = "https://doi.org/10.5281/zenodo.10498831"))
                            ), #end of tab panel
                 ##################################--DATA BY SITE TAB
                            tabPanel("Data by Site",
@@ -128,7 +131,11 @@ ui <- fluidPage(useShinyjs(),
                                     tags$i("These are not official GCR applications 
                                     and functionality is not guaranteed. User assumes all risk."),
                                     br(),
-                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com")
+                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
+                                    br(),
+                                    tags$i("This app can be cited by",
+                                           a("https://doi.org/10.5281/zenodo.10498831", 
+                                             href = "https://doi.org/10.5281/zenodo.10498831"))
                            ), #end of tab panel
                 ##################################--DATA BY TYPE TAB
                            tabPanel("Data by Type",
@@ -156,7 +163,11 @@ ui <- fluidPage(useShinyjs(),
                                     tags$i("These are not official GCR applications 
                                     and functionality is not guaranteed. User assumes all risk."),
                                     br(),
-                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com")
+                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
+                                    br(),
+                                    tags$i("This app can be cited by",
+                                           a("https://doi.org/10.5281/zenodo.10498831", 
+                                             href = "https://doi.org/10.5281/zenodo.10498831"))
                            ), #end of tab panel
                 ##################################--METADATA TAB
                            tabPanel("Metadata",
@@ -197,7 +208,9 @@ ui <- fluidPage(useShinyjs(),
                                     br(),
                                     tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
                                     br(),
-                                    tags$i("This app can be cited by https://doi.org/10.5281/zenodo.10498831"),
+                                    tags$i("This app can be cited by",
+                                           a("https://doi.org/10.5281/zenodo.10498831", 
+                                             href = "https://doi.org/10.5281/zenodo.10498831")),
                                     tags$head(
                                       tags$style(HTML("
                                       /* Define your standard hover color */
@@ -223,7 +236,6 @@ ui <- fluidPage(useShinyjs(),
                                           background-color: #3E5266 !important; color: #F7F4EC; /* Text color (White) */
                                         }"
                                       ))),
-                                    tags$head(includeHTML(("google_analytics.html"))),
                                     tags$script(HTML("
                                         $(document).on('click', '.custom-btn', function() {
                                           // Remove the selected class from all custom buttons

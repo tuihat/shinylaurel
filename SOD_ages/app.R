@@ -1,7 +1,7 @@
 #DSDP, ODP, IODP Age Map
 #started: 10 April 2023
-#updated: 10 April 2023
-#Laurel Childress; childress@iodp.tamu.edu
+#updated: 27 January 2026
+#Laurel Childress; childress@tamu.edu
 
 ###############################################################################
 # A very basic map leaflet and table of expedition site geologic ages.
@@ -11,7 +11,7 @@
 #...exhaustive and is based on http://iodp.tamu.edu/database/ages_dsdp.html
 ###############################################################################
 
-#Packages
+#######################--PACKAGES--#############################################
 if(!require(rmarkdown)){ #check if the package is installed and sourced
   install.packages("rmarkdown") #if not, install the package
   library(rmarkdown) #and source the package 
@@ -66,11 +66,14 @@ if(!require(shinydashboardPlus)){ #check if the package is installed and sourced
   install.packages("shinydashboardPlus") #if not, install the package
   library(shinydashboardPlus) #and source the package
 }
+################################################################################
 
-age_df <- read.csv("SOD_ages_edited3.csv")
+####################--IMPORT DATA--#############################################
+age_df <- read.csv("SOD_ages_edited_2026-3.csv")
+################################################################################
 
-#######EXP LIST ORDERFOR USE BELOW#############################################
-ages_unique <- c("Pleistocene", "Pliocene", "Miocene", "Oligocene", "Eocene", "Paleocene", "Cretaceous", "Jurassic", "Triassic", "Paleozoic", "Cambrian-Ordovician", "Precambrian")
+#############--ORDER SETTING FOR EXPEDITIONS, SITES, AGES--#####################
+ages_unique <- c("Pleistocene", "Pliocene", "Miocene", "Oligocene", "Eocene", "Paleocene", "Cretaceous", "Jurassic", "Triassic", "Permian", "Paleozoic", "Cambrian-Ordovician", "Precambrian")
 
 all_exp <- c("1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28",
              "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51", "52", "53", "54", "55",
@@ -82,7 +85,7 @@ all_exp <- c("1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13"
              "178", "179", "180", "181", "182", "183", "184", "185", "186", "187", "188", "189", "190", "191", "192", "193", "194", "195", "196", "197", "198", "199", "200",
              "201", "202", "203", "204", "205", "206", "207", "208", "209", "210", "301", "303", "304", "305", "306", "307", "308", "309", "311", "312", "320", "321", "323",
              "324", "317", "318", "327", "328", "329", "330", "334", "336", "339", "340T", "340", "342", "344", "345", "341S", "341", "346", "349", "350", "351", "352", "353",
-             "354", "355", "356", "359", "360", "361", "362", "362T", "363", "366", "367", "368", "369", "371", "372", "374", "375", "376", "378", "379", "382", "383", "385")
+             "354", "355", "356", "359", "360", "361", "362", "362T", "363", "366", "367", "368", "369", "371", "372", "374", "375", "376", "378", "379", "382", "383", "385", "390/393", "391", "392", "395/395C", "395", "396", "397", "398", "399", "400", "401", "402", "403")
 
 all_site <- c("1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25",
 "26", "27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38", "39", "40", "41", "42", "43", "44", "45", "46", "47", "48", "49", "50", "51",
@@ -156,11 +159,11 @@ all_site <- c("1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13
 "U1481", "U1482", "U1483", "U1484", "U1485", "U1486", "U1487", "U1488", "U1489", "U1490", "U1491", "U1492", "U1493", "U1494", "U1495", "U1496", "U1497", "U1498", 
 "U1499", "U1500", "U1501", "U1502", "U1503", "U1504", "U1505", "U1512", "U1513", "U1514", "U1515", "U1516", "U1506", "U1507", "U1508", "U1509", "U1510", "U1511", 
 "U1517", "U1521", "U1522", "U1523", "U1524", "U1525", "U1518", "U1519", "U1520", "U1526", "U1527", "U1528", "U1529", "U1530", "U1531", "U1553", "U1532", "U1533", 
-"U1534", "U1535", "U1536", "U1537", "U1538", "U1539", "U1540", "U1541", "U1542", "U1543", "U1544", "U1545", "U1546", "U1547", "U1548", "U1549", "U1550", "U1551", 
-"U1552")
+"U1534", "U1535", "U1536", "U1537", "U1538", "U1539", "U1540", "U1541", "U1542", "U1543", "U1544", "U1545", "U1546", "U1547", "U1548", "U1549", "U1550", "U1551", "U1552", "U1556", "U1557", "U1558", "U1559", "U1560", "U1561", "U1583", "U1575", "U1576", "U1577", "U1578", "U1584", "U1585", "U1579", "U1580", "U1581", "U1582", "U1554", "U1555", "U1562", "U1563", "U1564", "U1602", "U1565", "U1566", "U1567", "U1568", "U1569", "U1570", "U1571", "U1572", "U1573", "U1574", "U1586", "U1587", "U1588", "U1589", "U1590", "U1591", "U1592", "U1593", "U1594", "U1595", "U1596", "U1597", "U1598", "U1599", "U1600", "U1601", "U1603", "U1604", "U1605", "U1606", "U1607", "U1608", "U1609", "U1610", "U1611", "U1612", "U1613", "U1614", "U1615", "U1616", "U1617", "U1618", "U1619", "U1620", "U1621", "U1622", "U1623", "U1624"
+)
+################################################################################
 
-
-
+####################--USER INTERFACE--##########################################
 ui <- dashboardPage(
   title = "Scientific Ocean Drilling Site Ages", #website title
   header = dashboardHeader(title = "Scientific Ocean Drilling Site Ages"),
@@ -199,7 +202,7 @@ ui <- dashboardPage(
           DT::dataTableOutput("SiteHoleTable"))),
     br(),
     br(),
-    "Data is derived from: ",
+    "Data is derived from DSDP/ODP/IODP Initial Reports and Proceedings Volumes and may not reflect post-cruise research. Some data derived from: ",
     tags$a(href="http://iodp.tamu.edu/database/ages_dsdp.html", 
            "http://iodp.tamu.edu/database/ages_dsdp.html",
            target="_blank"), #app link
@@ -219,7 +222,9 @@ ui <- dashboardPage(
     br(),
     tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
     br(),
-    tags$i("This app can be cited by DOI: 10.5281/zenodo.10498831"),
+    tags$i("This app can be cited by",
+           a("https://doi.org/10.5281/zenodo.10498831", 
+             href = "https://doi.org/10.5281/zenodo.10498831")),
     br(),
     tags$head(tags$style(HTML('
         /* logo */
@@ -242,11 +247,12 @@ ui <- dashboardPage(
                               }
          .box-header{ display: none}
                            '))),
-    tags$head(includeHTML(("google_analytics.html"))),
     tags$script("document.getElementsByClassName('sidebar-toggle')[0].style.visibility = 'hidden';")
   )
 )
+################################################################################
 
+#####################--SERVER FUNCTIONS-########################################
 server <- function(input, output, session) {
 #########---Reactive Searched Dataframe---######################################
   

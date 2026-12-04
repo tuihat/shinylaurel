@@ -1,7 +1,7 @@
 #GCR Display Cores
 #started: 11 January 2023
 #updated: 2 November 2023
-#Laurel Childress; childress@iodp.tamu.edu
+#Laurel Childress; childress@tamu.edu
 
 ###############################################################################
 # This site previews core sections in the GCR that ready for quick display to 
@@ -11,7 +11,7 @@
 #...visual core description (VCD) are also provided.
 ###############################################################################
 
-#Packages
+#######################--PACKAGES--#############################################
 if(!require(shiny)){ #check if the package is installed and sourced
   install.packages("shiny") #if not, install the package
   library(shiny) #and source the package 
@@ -22,13 +22,14 @@ if(!require(shinydashboard)){ #check if the package is installed and sourced
   library(shinydashboard) #and source the package
 }
 ###############################################################################
+
+####################--USER INTERFACE--##########################################
 ui <- dashboardPage(
   title = "GCR Display Cores", #website title
   header = dashboardHeader(title = "GCR Display Cores"),
   dashboardSidebar(disable = TRUE),
   # sidebar = dashboardSidebar(width = "0px"),
   body = dashboardBody(
-    tags$head(includeHTML(("google_analytics.html"))),
     fluidRow( #row 1
       box(width = 6,
         title = "Leg 1, Site 2, Core 5R, Section 2",
@@ -574,19 +575,21 @@ ui <- dashboardPage(
                    column(width = 3, tags$a(href="http://publications.iodp.org/proceedings/345/EXP_REPT/CORES/CORU1415P.PDF", "VCD", target="_blank"))))
           # h5("Section CC also available.")) #app link
       )),
-    tags$i("These are not official IODP-JRSO applications 
+    tags$i("These are not official GCR/IODP-JRSO applications 
                                     and functionality is not guaranteed. User assumes all risk."), #italic disclaimer
   br(),
   tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
   br(),
-  tags$i("This app can be cited by DOI: 10.5281/zenodo.10498831")
+  tags$i("This app can be cited by",
+         a("https://doi.org/10.5281/zenodo.10498831", 
+           href = "https://doi.org/10.5281/zenodo.10498831"))
   )
 )
+################################################################################
 
+#####################--SERVER FUNCTIONS-########################################
 server <- function(input, output, session) {
-#########---Output Map---#######################################################
-  
-   
+
 }
 
 shinyApp(ui = ui, server = server)

@@ -1,7 +1,7 @@
 #GCR Sample Planning Applications
 #started: 23 January 2021
-#updated: 1 March 2024
-#Laurel Childress; childress@iodp.tamu.edu
+#updated: 4 December 2026
+#Laurel Childress; childress@tamu.edu
 
 ###############################################################################
 # This application provides several tools for sample planning purposes. 
@@ -14,6 +14,7 @@
 #...are provided.
 ###############################################################################
 
+#######################--PACKAGES--#############################################
 if(!require(rhandsontable)){ #check if the package is installed and sourced
   install.packages("rhandsontable") #if not, install the package
   library(rhandsontable) #and source the package
@@ -38,24 +39,67 @@ if(!require(DT)){ #check if the package is installed and sourced
   install.packages("DT") #if not, install the package
   library(DT) #and source the package
 }
+################################################################################
 
-###############################################################################
-#Data needed for App1 and App2
-#read in DSDP, ODP, and IODP files - separated only due to GitHub file size 
-#...upload limit. Can be combined locally.
+####################--IMPORT DATA--#############################################
 import_DSDP <- read.csv("Section Summary_DSDP.csv", stringsAsFactors = FALSE)
 import_ODP <- read.csv("Section Summary_ODP.csv", stringsAsFactors = FALSE)
 import_IODP <- read.csv("Section Summary_IODP.csv", stringsAsFactors = FALSE)
 section_summary <- do.call("rbind", list(import_DSDP, import_ODP, import_IODP))
 section_summary$Hole[section_summary$Hole == "*"] <- "NONE"
-#Data needed for App4
 table_template <- read.csv("table_template.csv", colClasses = c("character", "integer", "factor"))
 volumes <- read.csv("sample_volume.csv")
-###############################################################################
-#user interface appearance and assets
+################################################################################
+
+####################--USER INTERFACE--##########################################
 ui <- fluidPage(useShinyjs(), #to use shinyjs
                 navbarPage("GCR Sample Planning Apps", #title of the whole app
+                           id = "main_tabs",
+                           ##################################--HOME PAGE TAB
+                           tabPanel("Home", 
+                                    value = "home",
+                                    h3("GCR Sample Planning Apps"),
+                                    h5("This suite of apps over a wide range of 
+                                       tools for use when planning to submit a sample request."),
+                                    hr(),
+                                    fluidRow(
+                                      column(width = 12,
+                                             h4(actionLink("go_to_SampleIDdepth", "Sample ID from Depth Value")),
+                                             h5("This application converts meters below seafloor depth (mbsf),
+                                                in combination with Exp-Site-Hole information, into complete
+                                                Sample ID information (Exp-Site-Hole-Core-Section-cm offset)."),
+                                             br(),
+                                             h4(actionLink("go_to_depthSampleID", "Depth from Sample ID")),
+                                             h5("This application calculates meters below seafloor depth (mbsf)
+                                                based on Sample ID information (Exp-Site-Hole-Core-Section-cm offset)."),
+                                              br(),
+                                            h4(actionLink("go_to_repInterval", "Repetitive Sample Intervals")),
+                                            h5("If you are planning to request samples at a regular interval in
+                                               a hole (e.g. - one sample every 50 cm), this application assists
+                                               with easily generating a sample list."),
+                                            br(),
+                                            h4(actionLink("go_to_VolMassCalc", "Volume-Mass Calculator")),
+                                            h5("Calculator to quickly convert between volume (cc) and mass (g)
+                                               based on estimated sample density."),
+                                            br(),
+                                            h4(actionLink("go_to_VolSampleType", "Volume by Sample Type")),
+                                            h5("Calculate the expected volume of a sample based on sample
+                                               length(cm), sample type, and coring type.")
+                                      )
+                                    ),
+                                    hr(),
+                                    tags$i("These are not official GCR applications 
+                                    and functionality is not guaranteed. User assumes all risk."),
+                                    br(),
+                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
+                                    br(),
+                                    tags$i("This app can be cited by",
+                                           a("https://doi.org/10.5281/zenodo.10498831", 
+                                             href = "https://doi.org/10.5281/zenodo.10498831"))
+                           ), #end of tab panel
+                           ##################################--SAMPLEID FROM DEPTH TAB
                            tabPanel("SampleID from Depth Value", #App 1
+                                    value = "SampleIDdepth",
                                     h3("Single Sample"), #single sample mbsf feature
                                     h6("Use this tool for manual entry of a single depth request."),
                                     br(),
@@ -101,13 +145,57 @@ ui <- fluidPage(useShinyjs(), #to use shinyjs
                                           column(10,
                                                  DT::dataTableOutput("results_batch") #display the results
                                                  )), br(),
-                                    tags$i("These are not official IODP-JRSO applications 
+                                    tags$i("These are not official GCR applications 
                                     and functionality is not guaranteed. User assumes all risk."),
                                     br(),
                                     tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
                                     br(),
-                                    tags$i("This app can be cited by https://doi.org/10.5281/zenodo.10498831")), #italic disclaimer
+                                    tags$i("This app can be cited by",
+                                           a("https://doi.org/10.5281/zenodo.10498831", 
+                                             href = "https://doi.org/10.5281/zenodo.10498831"))), #italic disclaimer
+                           #end of tab panel
+                           ##################################--DEPTH FROM SAMPLE ID TAB
+                           tabPanel("Depth from SampleID", #App 1.5
+                                    value = "depthSampleID",
+                                    h3("Single Sample"), #single sample mbsf feature
+                                    h6("Use this tool for manual entry of a single depth request."),
+                                    br(),
+                                    fluidRow( #get user input of Exp, Site, Hole, mbsf
+                                      column(2,
+                                             selectInput('depthvar1', 'Expedition', 
+                                                         choices = c("choose Expedition first" = "", 
+                                                                     unique(section_summary$Exp))),
+                                             selectInput('depthvar2', 'Site', 'placeholder1'),
+                                             selectInput('depthvar3', 'Hole', 'placeholder2'),
+                                             selectInput('depthvar4', 'Core', 'placeholder3'),
+                                             selectInput('depthvar5', 'Section', 'placeholder4'),
+                                             # selectInput('depthvar4', 'Core', 
+                                             #             choices = c("choose Expedition first" = "", 
+                                             #                         unique(section_summary$Core))),
+                                             textInput("cm_samplevar", "cm offset on section:")
+                                      ),
+                                      column(10, #return result to user
+                                             h2("The depth is:"),
+                                             br(), br(), br(),
+                                             textOutput("mbsf_depth"), #depth output
+                                             tags$head(tags$style(HTML("#mbsf_depth {font-size: 30px;}"))),
+                                             br(), br(), br(),
+                                             h4("The LORE Section Summary row is shown here for convenience."),
+                                             DT::dataTableOutput("mbsf_results") #display the results
+                                      )),
+                                    hr(),
+                                    tags$i("These are not official GCR applications 
+                                    and functionality is not guaranteed. User assumes all risk."),
+                                    br(),
+                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
+                                    br(),
+                                    tags$i("This app can be cited by",
+                                           a("https://doi.org/10.5281/zenodo.10498831", 
+                                             href = "https://doi.org/10.5281/zenodo.10498831"))), #italic disclaimer
+                           #end of tab panel
+                           ##################################--REPETITIVE SAMPLE TAB
                            tabPanel("Repetitive Sample Intervals", #App 2
+                                    value = "repInterval",
                                     tags$i("Please note that there are very few guardrails
                                           in this application. If changing values causes
                                           disruptions, refresh the app.",
@@ -144,11 +232,18 @@ ui <- fluidPage(useShinyjs(), #to use shinyjs
                                     br(), br(),
                                     DT::dataTableOutput("results2"), #display the results
                                     width = 10,
-                                    tags$i("These are not official IODP-JRSO applications
+                                    tags$i("These are not official GCR applications
                                     and functionality is not guaranteed. User assumes all risk."), #italic disclaimer
                                     br(),
-                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com")),
+                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
+                                    br(),
+                                    tags$i("This app can be cited by",
+                                           a("https://doi.org/10.5281/zenodo.10498831", 
+                                             href = "https://doi.org/10.5281/zenodo.10498831"))
+                                    ),#end of tab panel
+                           ##################################--VOLUME MASS CALC TAB
                            tabPanel("Volume-Mass Calculator", #App 3
+                                    value = "VolMassCalc",
                                     h2("Determine mass from volume:"),
                                     numericInput("volume1", "Enter volume (cc):", value = 20),
                                     numericInput("density1", HTML(paste0("Enter density (g/cm",tags$sup("3"),"):")), value = 1.7),
@@ -167,9 +262,15 @@ ui <- fluidPage(useShinyjs(), #to use shinyjs
                                     tags$i("These are not official IODP-JRSO applications 
                                     and functionality is not guaranteed. User assumes all risk."),
                                     br(),
-                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com")#italic disclaimer
-                           ),
+                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
+                                    br(),
+                                    tags$i("This app can be cited by",
+                                           a("https://doi.org/10.5281/zenodo.10498831", 
+                                             href = "https://doi.org/10.5281/zenodo.10498831"))
+                           ),#end of tab panel
+                           ##################################--VOLUME BY SAMPLE TYPE TAB
                            tabPanel("Volume by Sample Type", #App 4
+                                    value = "VolSampleType",
                                     h4("Choose whether to paste or hand-type a small number of samples,
                                        or if you would rather upload a template with many samples."), br(),
                                     tabsetPanel(
@@ -194,7 +295,12 @@ ui <- fluidPage(useShinyjs(), #to use shinyjs
                                              tags$i("These are not official IODP-JRSO applications 
                                     and functionality is not guaranteed. User assumes all risk."),
                                              br(),
-                                             tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com")),
+                                             tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
+                                             br(),
+                                             tags$i("This app can be cited by",
+                                                    a("https://doi.org/10.5281/zenodo.10498831", 
+                                                      href = "https://doi.org/10.5281/zenodo.10498831"))
+                                             ),
                                     tabPanel("Large sample set (batch processing)",
                                              h6("1. Download the template and enter data for all columns."),
                                              fluidRow( #user must comply with template use
@@ -229,12 +335,62 @@ ui <- fluidPage(useShinyjs(), #to use shinyjs
                                     tags$i("These are not official IODP-JRSO applications 
                                     and functionality is not guaranteed. User assumes all risk."),
                                     br(),
-                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"))) #italic disclaimer
+                                    tags$i("Questions, comments, concerns, compliments: shinylaurelwebmaster@gmail.com"),
+                                    br(),
+                                    tags$i("This app can be cited by",
+                                           a("https://doi.org/10.5281/zenodo.10498831", 
+                                             href = "https://doi.org/10.5281/zenodo.10498831")))
+                                    ) #end of tab panel
                            )
                            
 ))
+################################################################################
 
+#####################--SERVER FUNCTIONS-########################################
 server <- function(input, output, session) {
+  ####################--HOME PAGE TAB NAVIGATION################################
+  observeEvent(input$go_to_SampleIDdepth, {
+    updateTabsetPanel(
+      session = session, 
+      inputId = "main_tabs", #target the parent container
+      selected = "SampleIDdepth" #target the specific tabPanel value
+    )
+  })
+  
+  observeEvent(input$go_to_depthSampleID, {
+    updateTabsetPanel(
+      session = session, 
+      inputId = "main_tabs", #target the parent container
+      selected = "depthSampleID" #target the specific tabPanel value
+    )
+  })
+  
+  observeEvent(input$go_to_repInterval, {
+    updateTabsetPanel(
+      session = session, 
+      inputId = "main_tabs", #target the parent container
+      selected = "repInterval" #target the specific tabPanel value
+    )
+  })
+  
+  
+  observeEvent(input$go_to_VolMassCalc, {
+    updateTabsetPanel(
+      session = session, 
+      inputId = "main_tabs", #target the parent container
+      selected = "VolMassCalc" #target the specific tabPanel value
+    )
+  })
+  
+  
+  observeEvent(input$go_to_VolSampleType, {
+    updateTabsetPanel(
+      session = session, 
+      inputId = "main_tabs", #target the parent container
+      selected = "VolSampleType" #target the specific tabPanel value
+    )
+  })
+  
 #######Application 1############################################################
   ##Limit site choices based on Expedition choice  
   observe({
@@ -340,6 +496,84 @@ server <- function(input, output, session) {
         content = function(file) {
             write.csv(yourbatch(), file, row.names = FALSE)
         })
+################################################################################
+################################################################################
+###Application 1.5###
+    ##Limit site choices based on Expedition choice  
+    observe({ #use Exp to limit Site choices
+      updateSelectInput(session, "depthvar2", choices = with(section_summary, Site[Exp == input$depthvar1]))
+      reset("cm_samplevar")
+    })
+    ##Limit hole choices based on Site choice
+    observeEvent(input$depthvar2, { #use Site to limit Hole choices
+      column_levels <- with(section_summary, Hole[Site == input$depthvar2])
+      updateSelectInput(session, "depthvar3", choices = column_levels)
+      reset("cm_samplevar")
+    })
+
+    ##Limit core choices based on Exp/Site/Hole
+    toListen_depth <- reactive({
+      list(input$depthvar1, input$depthvar2, input$depthvar3)
+    })
+
+    observeEvent(toListen_depth(), { #use Site and Hole to limit Core choices
+      column_levels <- with(section_summary, Core[Site == input$depthvar2 & Hole == input$depthvar3])
+      updateSelectInput(session, "depthvar4", choices = column_levels)
+      reset("cm_samplevar")
+    })
+    
+    ##Limit section choices
+    toListen_depth2 <- reactive({
+      list(input$depthvar1, input$depthvar2, input$depthvar3, input$depthvar4)
+    })
+    
+    observeEvent(toListen_depth2(), { #use Site and Hole and Core to limit section choices
+      column_levels <- with(section_summary, Sect[Site == input$depthvar2 & Hole == input$depthvar3 & Core == input$depthvar4])
+      updateSelectInput(session, "depthvar5", choices = column_levels)
+      reset("cm_samplevar")
+    })
+    
+    #The central part: determines which Sample ID row is correct to get depth from
+    filtered_mbsfDepth <- reactive({
+      #get the rows that match the Exp, Site, Hole
+      the_chosen <- subset(section_summary, Exp == input$depthvar1 & Site == input$depthvar2 & Hole == input$depthvar3
+                           & Core == input$depthvar4 & Sect == input$depthvar5)
+    })
+    
+    the_real_mbsf <- reactive({
+      the_chosen <- filtered_mbsfDepth()
+      #add cm to top depth of section
+      cm_depth_input <- as.numeric(input$cm_samplevar)
+      mbsf <- the_chosen$Top.depth.CSF.A..m. + (cm_depth_input / 100)
+    })
+      
+    #String output of desired Sample ID
+    output$mbsf_depth <- renderText({
+      req(!is.na(the_real_mbsf()))
+      tmp2 <- the_real_mbsf()
+      paste0(tmp2, " CSF-A m")
+    }) 
+
+    #Table output of results; not necessary but makes you feel good and see meters
+    output$mbsf_results <- DT::renderDataTable({ #print the table to feel successful
+      pretty_table <- filtered_mbsfDepth()
+      pretty_table <- pretty_table[,1:18]
+      names(pretty_table)[7] <- "Recovered length (m)"
+      names(pretty_table)[8] <- "Curated length (m)"
+      names(pretty_table)[9] <- "Top depth (CSF-A m)"
+      names(pretty_table)[10] <- "Bottom depth (CSF-A m)"
+      names(pretty_table)[11] <- "Top depth (CSF-B m)"
+      names(pretty_table)[12] <- "Bottom depth (CSF-B m)"
+      names(pretty_table)[13] <- "Text ID, Section"
+      names(pretty_table)[14] <- "Text ID, Archive half"
+      names(pretty_table)[15] <- "Text ID, Working half"
+      names(pretty_table)[16] <- "# catwalk samples"
+      names(pretty_table)[17] <- "# section half samples"
+      names(pretty_table)[18] <- "Comment"
+      DT::datatable(pretty_table, rownames = FALSE, options = list(pageLength = 5, 
+                                                 language = list(
+                                                   zeroRecords = "Select single depth request values for Expedition, Site, Hole, and mbsf.")))
+    })
 ################################################################################
 ################################################################################
 ###Application 2###
